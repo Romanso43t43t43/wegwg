@@ -1,0 +1,36 @@
+<script></script>
+<template>
+
+
+<header class="bg-dark p-3">
+    <ul class="nav container">
+        <li class="nav-item"><NuxtLink class="nav-link text-white" to="/">Главная</NuxtLink></li>
+        <li class="nav-item"><NuxtLink class="nav-link text-white" to="/contacts">Контакты</NuxtLink></li>
+        <li class="nav-item"><NuxtLink class="nav-link text-white" to="/users/">Пользователи</NuxtLink></li>
+    </ul>
+</header>
+
+
+<div class="container py-5">
+<slot></slot>
+
+</div>
+
+</template>
+
+
+<style>
+
+header a:not(.router-link-exact-active):hover {
+    text-decoration: underline;
+}
+
+header a.router-link-exact-active {
+    color: #ffb636!important;
+    font-weight: 500;
+}
+
+h1 {
+    color: red;
+}
+</style>
